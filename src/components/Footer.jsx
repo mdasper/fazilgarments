@@ -69,6 +69,19 @@ export default function Footer({ onTabChange }) {
         {/* Clean Bottom Copyright */}
         <div className="footer-neat-bottom">
           <p>© 1999–2025 FAZIL GARMENTS &amp; TEXTILES. All Rights Reserved.</p>
+          <a
+            href="https://11-11-digital-solution.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-credit"
+          >
+            <span className="footer-credit-label">Crafted by</span>
+            <img
+              src="https://11-11-digital-solution.vercel.app/logo-credit.png"
+              alt="11 11 Digital Solutions"
+            />
+            <span className="footer-credit-name">11 11 Digital Solutions</span>
+          </a>
         </div>
       </div>
     </footer>
